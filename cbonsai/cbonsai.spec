@@ -1,9 +1,9 @@
-%global commit 50fe627c84036e3be4115b02be04d17f58480199
+%global commit 9d6352087355ad4db5a3134e4fc22fb37eb01a48
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
 
 Name:           cbonsai
-Version:        1.3.1
-Release:        2.20230125git%{shortcommit}%{?dist}
+Version:        1.4.2
+Release:        1.20261130git%{shortcommit}%{?dist}
 Summary:        Grow bonsai trees in your terminal
 
 License:        GPLv3
@@ -40,7 +40,7 @@ and live (see growth step-by-step).
 %doc README.md
 
 %changelog
-* Wed Jan 25 2023 Oğuz Ersen <oguz@ersen.moe> - 1.3.1-2.20230125git50fe627
+* Mon Nov 30 2026 Oğuz Ersen <oguz@ersen.moe> - 1.4.2-1.20261130git9d63520
 - Rebuild for the latest git commit
 
 * Sun Aug 15 2021 Oğuz Ersen <oguz@ersen.moe> - 1.3.1-1
