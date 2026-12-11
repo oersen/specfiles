@@ -1,9 +1,9 @@
-%global commit 4ae78249f39e1c9ce67a939d338aab2ad1e3d919
+%global commit a7a1d7fd0af0a0bb0bb5e193eb849078ad9095a6
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
 
 Name:           wvkbd
-Version:        0.21
-Release:        1.20261118git%{shortcommit}%{?dist}
+Version:        0.21.1
+Release:        1.20261211git%{shortcommit}%{?dist}
 Summary:        On-screen virtual keyboard for wlroots
 
 License:        GPLv3 and MIT
@@ -44,14 +44,14 @@ LDFLAGS="${LDFLAGS/" -specs=/usr/lib/rpm/redhat/redhat-hardened-ld"/}"
 %doc README.md
 
 %changelog
+* Fri Dec 11 2026 Oğuz Ersen <oguz@ersen.moe> - 0.21.1-1.20261211gita7a1d7f
+- Rebuild for the new version
+
 * Web Nov 18 2026 Oğuz Ersen <oguz@ersen.moe> - 0.21-1.20261118git4ae7824
 - Change build to deskintl
 
 * Tue Nov 17 2026 Oğuz Ersen <oguz@ersen.moe> - 0.21-1.20261117git4ae7824
 - Rebuild for the latest git commit
-
-* Wed Oct 28 2026 Oğuz Ersen <oguz@ersen.moe> - 0.21-1.20261028gitf7e9ea3
-- Rebuild for the new version
 
 * Wed Mar 09 2022 Oğuz Ersen <oguz@ersen.moe> - 0.7-1.20220309gite5648bc
 - Initial version of the package
